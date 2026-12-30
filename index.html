@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="NUTRIVA — Nutrition Care Management System">
+  <title>NUTRIVA | Nutrition Care Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">N</div><div><b>NUTRIVA</b><small>Nutrition Care Management</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <button class="nav active" data-page="dashboard">▦ <span>Dashboard</span></button>
+  <button class="nav" data-page="patients">♙ <span>Data Pasien</span></button>
+  <button class="nav" data-page="screening">☷ <span>Skrining Gizi</span></button>
+  <button class="nav" data-page="assessment">✚ <span>Asesmen & Diagnosis</span></button>
+  <button class="nav" data-page="meal">♧ <span>Perencanaan Menu</span></button>
+  <button class="nav" data-page="monitoring">◷ <span>Monitoring & Evaluasi</span></button>
+  <div class="side-note"><b>Nutrition Care Process</b><p>Assessment · Diagnosis · Intervention · Monitoring</p></div>
+  <div class="user"><div class="avatar">AG</div><div><b>Ahli Gizi Demo</b><small>Prototype account</small></div></div>
+</aside>
+<main class="main">
+  <header class="topbar"><button class="hamb" id="hamb">☰</button><div class="breadcrumb">NUTRIVA <span>/</span> <b id="crumb">Dashboard</b></div><div class="top-right"><span id="today"></span><div class="avatar">AG</div></div></header>
+  <div class="content">
+    <section class="page active" id="dashboard">
+      <div class="hero"><div><div class="eyebrow">NUTRITION CARE MANAGEMENT SYSTEM</div><h1>Selamat datang kembali 👋</h1><p>Kelola pelayanan asuhan gizi secara terintegrasi dan personal.</p></div><button class="primary" data-go="patients">＋ Tambah Pasien</button></div>
+      <div class="stats">
+        <article class="stat"><div class="ico purple">♙</div><div><small>Total Pasien</small><strong>128</strong><em>+12 bulan ini</em></div></article>
+        <article class="stat"><div class="ico green">☷</div><div><small>Skrining Selesai</small><strong>96</strong><em>75% dari total pasien</em></div></article>
+        <article class="stat"><div class="ico amber">◷</div><div><small>Perlu Tindak Lanjut</small><strong>18</strong><em>Perlu ditinjau</em></div></article>
+        <article class="stat"><div class="ico rose">✚</div><div><small>Monitoring Hari Ini</small><strong>34</strong><em>Catatan masuk</em></div></article>
+      </div>
+      <div class="two-col">
+        <article class="panel"><div class="panel-head"><div><h2>Ringkasan Pelayanan</h2><p>Ilustrasi aktivitas periode berjalan</p></div><span class="tag">Desember 2026</span></div><div class="chart"><div style="height:42%"><i></i><small>1–5</small></div><div style="height:65%"><i></i><small>6–10</small></div><div style="height:53%"><i></i><small>11–15</small></div><div style="height:83%"><i></i><small>16–20</small></div><div style="height:72%"><i></i><small>21–25</small></div><div style="height:94%"><i></i><small>26–30</small></div></div><div class="legend">● Aktivitas asesmen dan monitoring (ilustrasi)</div></article>
+        <article class="panel"><div class="panel-head"><div><h2>Perlu Perhatian</h2><p>Contoh daftar tindak lanjut</p></div><button class="link" data-go="monitoring">Lihat semua →</button></div>
+          <div class="task"><span class="task-icon">!</span><div><b>Monitoring belum diperbarui</b><small>Pasien Contoh A · 3 hari lalu</small></div><span class="state warn">Tinjau</span></div>
+          <div class="task"><span class="task-icon">!</span><div><b>Validasi hasil skrining</b><small>Pasien Contoh B · Hari ini</small></div><span class="state warn">Tinjau</span></div>
+          <div class="task"><span class="task-icon done">✓</span><div><b>Rencana menu menunggu review</b><small>Pasien Contoh C · Hari ini</small></div><span class="state ok">Review</span></div>
+        </article>
+      </div>
+      <article class="panel"><div class="panel-head"><div><h2>Pasien Terbaru</h2><p>Data demonstrasi, bukan data pasien nyata</p></div><button class="link" data-go="patients">Kelola pasien →</button></div><div class="table-scroll"><table><thead><tr><th>Nama Pasien</th><th>Kelompok</th><th>Pembaruan</th><th>Status</th></tr></thead><tbody><tr><td><b>Pasien Contoh A</b><small>NV-001</small></td><td>Dewasa</td><td>30 Des 2026</td><td><span class="state ok">Aktif</span></td></tr><tr><td><b>Pasien Contoh B</b><small>NV-002</small></td><td>Ibu hamil</td><td>29 Des 2026</td><td><span class="state warn">Perlu review</span></td></tr><tr><td><b>Pasien Contoh C</b><small>NV-003</small></td><td>Lansia</td><td>28 Des 2026</td><td><span class="state ok">Aktif</span></td></tr></tbody></table></div></article>
+    </section>
+    <section class="page" id="patients"><div class="page-title"><div><div class="eyebrow">MANAJEMEN DATA</div><h1>Data Pasien</h1><p>Kelola profil dan penugasan pasien.</p></div><button class="primary" id="addPatient">＋ Tambah Pasien</button></div><article class="panel"><div class="panel-head"><div><h2>Daftar Pasien</h2><p>Data contoh untuk pratinjau antarmuka</p></div><input class="search" id="search" placeholder="Cari pasien..."></div><div class="table-scroll"><table id="patientTable"><thead><tr><th>ID</th><th>Nama</th><th>Kelompok</th><th>Ahli Gizi</th><th>Status</th></tr></thead><tbody><tr><td>NV-001</td><td>Pasien Contoh A</td><td>Dewasa</td><td>Ahli Gizi Demo</td><td><span class="state ok">Aktif</span></td></tr><tr><td>NV-002</td><td>Pasien Contoh B</td><td>Ibu hamil</td><td>Ahli Gizi Demo</td><td><span class="state warn">Perlu review</span></td></tr><tr><td>NV-003</td><td>Pasien Contoh C</td><td>Lansia</td><td>Ahli Gizi Demo</td><td><span class="state ok">Aktif</span></td></tr></tbody></table></div></article></section>
+    <section class="page" id="screening"><div class="page-title"><div><div class="eyebrow">PENAPISAN RISIKO</div><h1>Skrining Gizi</h1><p>Pengelolaan proses skrining dan validasi oleh ahli gizi.</p></div></div><article class="panel"><div class="notice">Instrumen harus menggunakan versi tervalidasi dan dikonfigurasi oleh tenaga ahli. Pemilihan instrumen mempertimbangkan usia, kondisi klinis, dan tempat pelayanan.</div><div class="empty"><div>☷</div><h3>Belum ada sesi skrining</h3><p>Data akan tampil setelah instrumen tervalidasi dikonfigurasi.</p></div></article></section>
+    <section class="page" id="assessment"><div class="page-title"><div><div class="eyebrow">NUTRITION CARE PROCESS</div><h1>Asesmen & Diagnosis</h1><p>Dokumentasi asuhan gizi secara sistematis.</p></div></div><div class="ncp-grid"><article class="ncp"><b>01</b><h3>Assessment</h3><p>Antropometri, biokimia, klinis, riwayat diet, dan data personal.</p></article><article class="ncp"><b>02</b><h3>Nutrition Diagnosis</h3><p>Penetapan diagnosis gizi menggunakan format PES.</p></article><article class="ncp"><b>03</b><h3>Nutrition Intervention</h3><p>Penetapan tujuan, strategi, dan preskripsi intervensi.</p></article><article class="ncp"><b>04</b><h3>Monitoring & Evaluation</h3><p>Evaluasi indikator dan respons pasien terhadap intervensi.</p></article></div></section>
+    <section class="page" id="meal"><div class="page-title"><div><div class="eyebrow">INTERVENSI GIZI</div><h1>Perencanaan Menu</h1><p>Rencana makan individual yang ditinjau ahli gizi.</p></div></div><article class="panel"><div class="notice">Perhitungan kebutuhan dan komposisi zat gizi harus menggunakan metode serta database komposisi pangan yang dapat diverifikasi.</div><div class="empty"><div>♧</div><h3>Belum ada rencana menu</h3><p>Menu akan ditampilkan setelah dibuat dan disetujui ahli gizi.</p></div></article></section>
+    <section class="page" id="monitoring"><div class="page-title"><div><div class="eyebrow">PEMANTAUAN BERKALA</div><h1>Monitoring & Evaluasi</h1><p>Pantau asupan, kepatuhan, antropometri, dan keluhan pasien.</p></div></div><article class="panel"><div class="empty"><div>◷</div><h3>Belum ada catatan monitoring</h3><p>Catatan akan muncul setelah pasien mengirimkan pembaruan.</p></div></article></section>
+    <footer>© 2026 NUTRIVA · Prototype antarmuka · Personalized Nutrition, Better Living.</footer>
+  </div>
+</main>
+<div class="backdrop" id="modal"><div class="modal"><button class="close" id="close">×</button><h2>Tambah Pasien</h2><p>Formulir demonstrasi. Data belum disimpan ke server.</p><label>Nama pasien<input placeholder="Masukkan nama contoh"></label><label>Kelompok<select><option>Dewasa</option><option>Anak</option><option>Remaja</option><option>Lansia</option><option>Ibu hamil</option><option>Ibu menyusui</option></select></label><button class="primary" id="save">Simpan demo</button></div></div>
+<script src="app.js"></script>
+</body></html>
